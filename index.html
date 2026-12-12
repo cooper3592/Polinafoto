@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Полина Саблина — фотограф. Семейные съёмки, портреты и любовные истории.">
+  <title>Полина Саблина — фотограф</title>
+
+  <!-- Шрифты Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ссылка для быстрого перехода к контенту (доступность) -->
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- ======================= ШАПКА / НАВИГАЦИЯ ======================= -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#hero" class="logo" aria-label="Полина Саблина — на главную">Полина</a>
+
+      <!-- Кнопка-бургер (видна на мобильных) -->
+      <button class="burger" id="burger" type="button"
+              aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#portfolio">Портфолио</a></li>
+          <li class="nav__item"><a class="nav__link" href="#about">Об авторе</a></li>
+          <li class="nav__item"><a class="nav__link" href="#price">Прайс</a></li>
+          <li class="nav__item"><a class="nav__link" href="#info">Инфо</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ======================= ГЛАВНЫЙ ЭКРАН (HERO) ======================= -->
+    <section class="hero" id="hero" aria-label="Главный экран">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__slide is-active" src="img/hero.jpg" alt="" fetchpriority="high">
+        <img class="hero__slide" src="img/hero-2.jpg" alt="">
+        <img class="hero__slide" src="img/hero-3.jpg" alt="">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow">Фотограф</p>
+        <h1 class="hero__title">Полина Саблина</h1>
+        <p class="hero__subtitle">Семейные съёмки&nbsp;· портреты&nbsp;· любовные истории</p>
+        <a class="btn btn--ghost" href="#portfolio">Смотреть портфолио</a>
+      </div>
+    </section>
+
+    <!-- ======================= ПОРТФОЛИО ======================= -->
+    <section class="section portfolio" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title" id="portfolio-title">Портфолио</h2>
+          <p class="section__subtitle">Истории, которые хочется пересматривать снова и снова</p>
+        </header>
+
+        <!-- Фильтр категорий -->
+        <div class="filters reveal" role="tablist" aria-label="Категории портфолио">
+          <button class="filter is-active" type="button" role="tab" aria-selected="true" data-filter="all">Все</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="family">Семейные</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="portrait">Портреты</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="love">Любовная история</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="newyear">Новый год</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="wonder">В ожидании чуда</button>
+        </div>
+
+        <!-- Галерея -->
+        <div class="gallery" id="gallery">
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-1.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-2.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-3.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-4.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-5.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-6.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-7.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-8.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-9.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="all" data-caption="Фотография из портфолио" data-all="1">
+            <img src="img/gallery-all-10.jpg" alt="Фотография из портфолио" loading="lazy">
+            <figcaption class="gallery__caption">Портфолио</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="family" data-caption="Семейная фотосессия">
+            <img src="img/gallery-family-1.jpg" alt="Семейная фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Семейные</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="family" data-caption="Семейная фотосессия">
+            <img src="img/gallery-family-2.jpg" alt="Семейная фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Семейные</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="family" data-caption="Семейная фотосессия">
+            <img src="img/gallery-family-3.jpg" alt="Семейная фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Семейные</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="family" data-caption="Семейная фотосессия">
+            <img src="img/gallery-family-4.jpg" alt="Семейная фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Семейные</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="family" data-caption="Семейная фотосессия">
+            <img src="img/gallery-family-5.jpg" alt="Семейная фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Семейные</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="family" data-caption="Семейная фотосессия">
+            <img src="img/gallery-family-6.jpg" alt="Семейная фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Семейные</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="portrait" data-caption="Индивидуальный портрет">
+            <img src="img/gallery-portrait-1.jpg" alt="Индивидуальный портрет" loading="lazy">
+            <figcaption class="gallery__caption">Портреты</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="portrait" data-caption="Индивидуальный портрет">
+            <img src="img/gallery-portrait-2.jpg" alt="Индивидуальный портрет" loading="lazy">
+            <figcaption class="gallery__caption">Портреты</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="portrait" data-caption="Индивидуальный портрет">
+            <img src="img/gallery-portrait-3.jpg" alt="Индивидуальный портрет" loading="lazy">
+            <figcaption class="gallery__caption">Портреты</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="portrait" data-caption="Индивидуальный портрет">
+            <img src="img/gallery-portrait-4.jpg" alt="Индивидуальный портрет" loading="lazy">
+            <figcaption class="gallery__caption">Портреты</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="portrait" data-caption="Индивидуальный портрет">
+            <img src="img/gallery-portrait-5.jpg" alt="Индивидуальный портрет" loading="lazy">
+            <figcaption class="gallery__caption">Портреты</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="portrait" data-caption="Индивидуальный портрет">
+            <img src="img/gallery-portrait-6.jpg" alt="Индивидуальный портрет" loading="lazy">
+            <figcaption class="gallery__caption">Портреты</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="portrait" data-caption="Индивидуальный портрет">
+            <img src="img/gallery-portrait-7.jpg" alt="Индивидуальный портрет" loading="lazy">
+            <figcaption class="gallery__caption">Портреты</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="portrait" data-caption="Индивидуальный портрет">
+            <img src="img/gallery-portrait-8.jpg" alt="Индивидуальный портрет" loading="lazy">
+            <figcaption class="gallery__caption">Портреты</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="love" data-caption="Любовная история">
+            <img src="img/gallery-love-1.jpg" alt="Любовная история" loading="lazy">
+            <figcaption class="gallery__caption">Любовная история</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="love" data-caption="Любовная история">
+            <img src="img/gallery-love-2.jpg" alt="Любовная история" loading="lazy">
+            <figcaption class="gallery__caption">Любовная история</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="love" data-caption="Любовная история">
+            <img src="img/gallery-love-3.jpg" alt="Любовная история" loading="lazy">
+            <figcaption class="gallery__caption">Любовная история</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="love" data-caption="Любовная история">
+            <img src="img/gallery-love-4.jpg" alt="Любовная история" loading="lazy">
+            <figcaption class="gallery__caption">Любовная история</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="love" data-caption="Любовная история">
+            <img src="img/gallery-love-5.jpg" alt="Любовная история" loading="lazy">
+            <figcaption class="gallery__caption">Любовная история</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="love" data-caption="Любовная история">
+            <img src="img/gallery-love-6.jpg" alt="Любовная история" loading="lazy">
+            <figcaption class="gallery__caption">Любовная история</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="newyear" data-caption="Новогодняя фотосессия">
+            <img src="img/gallery-newyear-1.jpg" alt="Новогодняя фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Новый год</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="newyear" data-caption="Новогодняя фотосессия">
+            <img src="img/gallery-newyear-2.jpg" alt="Новогодняя фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Новый год</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="newyear" data-caption="Новогодняя фотосессия">
+            <img src="img/gallery-newyear-3.jpg" alt="Новогодняя фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Новый год</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="newyear" data-caption="Новогодняя фотосессия">
+            <img src="img/gallery-newyear-4.jpg" alt="Новогодняя фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Новый год</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="newyear" data-caption="Новогодняя фотосессия">
+            <img src="img/gallery-newyear-5.jpg" alt="Новогодняя фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Новый год</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="newyear" data-caption="Новогодняя фотосессия">
+            <img src="img/gallery-newyear-6.jpg" alt="Новогодняя фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Новый год</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="newyear" data-caption="Новогодняя фотосессия">
+            <img src="img/gallery-newyear-7.jpg" alt="Новогодняя фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Новый год</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="newyear" data-caption="Новогодняя фотосессия">
+            <img src="img/gallery-newyear-8.jpg" alt="Новогодняя фотосессия" loading="lazy">
+            <figcaption class="gallery__caption">Новый год</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-1.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-2.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-3.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-4.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-5.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-6.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-7.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-8.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-9.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-category="wonder" data-caption="Фотосессия «В ожидании чуда»">
+            <img src="img/gallery-wonder-10.jpg" alt="Фотосессия «В ожидании чуда»" loading="lazy">
+            <figcaption class="gallery__caption">В ожидании чуда</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ОБ АВТОРЕ ======================= -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img src="img/about.jpg" alt="Полина Саблина — фотограф" loading="lazy">
+        </div>
+        <div class="about__content reveal">
+          <h2 class="section__title" id="about-title">Об авторе</h2>
+          <p class="about__lead">Привет! Я Полина — фотограф, для которого каждый кадр&nbsp;— это маленькая история.</p>
+          <p class="about__text">
+            Снимаю искренние и живые кадры: семейные прогулки, портреты и истории любви.
+            Мне важно, чтобы на фотографиях вы были настоящими — без зажатости и постановочности.
+            Помогаю расслабиться перед камерой и запечатлеть те моменты, которые хочется сохранить навсегда.
+          </p>
+          <p class="about__text">
+            Работаю в Кемерово и области, выезжаю в другие города по договорённости.
+            Снимаю на естественном свете в студии или на природе.
+          </p>
+          <ul class="about__list">
+            <li class="about__list-item">Фотограф широкого профиля</li>
+            <li class="about__list-item">Индивидуальный подход к каждой съёмке</li>
+            <li class="about__list-item">Готовые снимки — от 2 дней</li>
+          </ul>
+          <blockquote class="about__quote">«Цените моменты — они всё, что у нас есть»</blockquote>
+          <a class="btn btn--solid" href="#contact">Связаться со мной</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ПРАЙС / УСЛУГИ ======================= -->
+    <section class="section price" id="price" aria-labelledby="price-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title" id="price-title">Прайс</h2>
+          <p class="section__subtitle">Выберите подходящий формат съёмки</p>
+        </header>
+
+        <div class="price__grid">
+          <article class="card reveal">
+            <h3 class="card__title">Семейная съёмка</h3>
+            <p class="card__price">от 6 000 ₽</p>
+            <ul class="card__list">
+              <li>1,5–2 часа съёмки</li>
+              <li>Обработка всех кадров</li>
+              <li>50–60 фотографий в ретуши</li>
+              <li>Съёмка в студии или на природе</li>
+            </ul>
+            <a class="btn btn--outline" href="#contact" data-booking="family">Записаться</a>
+          </article>
+
+          <article class="card card--featured reveal">
+            <h3 class="card__title">Портретная съёмка</h3>
+            <p class="card__price">от 4 000 ₽</p>
+            <ul class="card__list">
+              <li>1 час съёмки</li>
+              <li>Помощь с позированием</li>
+              <li>30–40 фотографий в ретуши</li>
+              <li>Подбор локации и образа</li>
+            </ul>
+            <a class="btn btn--outline" href="#contact" data-booking="portrait">Записаться</a>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card__title">Любовная история</h3>
+            <p class="card__price">от 4 000 ₽</p>
+            <ul class="card__list">
+              <li>1–1,5 часа съёмки</li>
+              <li>Романтическая атмосфера</li>
+              <li>40–50 фотографий в ретуши</li>
+              <li>Маршрут и идеи для съёмки</li>
+            </ul>
+            <a class="btn btn--outline" href="#contact" data-booking="love">Записаться</a>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card__title">Новый год</h3>
+            <p class="card__price">от 4 000 ₽</p>
+            <ul class="card__list">
+              <li>1 час съёмки</li>
+              <li>Новогодняя атмосфера</li>
+              <li>50–60 фотографий</li>
+              <li>Съёмка в студии</li>
+            </ul>
+            <a class="btn btn--outline" href="#contact" data-booking="newyear">Записаться</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ИНФО (отзывы + вопросы) ======================= -->
+    <section class="section info" id="info" aria-labelledby="info-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title" id="info-title">Инфо</h2>
+          <p class="section__subtitle">Отзывы и ответы на частые вопросы</p>
+        </header>
+
+        <div class="info__grid">
+          <!-- Отзывы -->
+          <div class="reviews reveal">
+            <h3 class="info__subtitle">Отзывы</h3>
+            <div class="reviews__list">
+              <blockquote class="review">
+                <p class="review__text">«Полина снимала нашу семью — получилось очень живо и тепло. Дети вели себя естественно, а кадры теперь украшают весь дом!»</p>
+                <cite class="review__author">Анна, семейная съёмка</cite>
+              </blockquote>
+              <blockquote class="review">
+                <p class="review__text">«Огромное спасибо за портреты! Никогда не любила фотографироваться, но с Полиной это было легко и совсем не страшно.»</p>
+                <cite class="review__author">Мария, портретная съёмка</cite>
+              </blockquote>
+              <blockquote class="review">
+                <p class="review__text">«Съёмка любовной истории превзошла все ожидания. Кадры — нежные и настоящие. Рекомендую от всего сердца!»</p>
+                <cite class="review__author">Дмитрий и Ольга</cite>
+              </blockquote>
+            </div>
+          </div>
+
+          <!-- Вопрос — ответ (нативный аккордеон) -->
+          <div class="faq reveal">
+            <h3 class="info__subtitle">Вопрос — ответ</h3>
+            <div class="faq__list">
+              <details class="faq__item">
+                <summary class="faq__question">Как записаться на съёмку?</summary>
+                <p class="faq__answer">Напишите мне через форму в разделе «Контакты» или в мессенджер — договоримся о дате, локации и деталях.</p>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">Сколько ждать готовые фотографии?</summary>
+                <p class="faq__answer">Обычно от 2 до 10 дней в зависимости от формата съёмки. Точные сроки озвучиваю при обсуждении заказа.</p>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">Что надеть на фотосессию?</summary>
+                <p class="faq__answer">Подготовлю рекомендации по образам и цветам. Главное — чтобы вам было комфортно и вы чувствовали себя собой.</p>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">Можно ли перенести дату съёмки?</summary>
+                <p class="faq__answer">Да, перенос возможен. Просто сообщите мне об этом заранее — подберём новую удобную дату.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= КОНТАКТЫ ======================= -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__info reveal">
+          <h2 class="section__title" id="contact-title">Контакты</h2>
+          <p class="contact__text">Остались вопросы или хотите забронировать дату? Напишите мне — с радостью отвечу.</p>
+          <ul class="contact__list">
+            <li class="contact__list-item">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.2 2.2z"/></svg>
+              <a href="tel:+79232728815">+7 (923) 272-88-15</a>
+            </li>
+            <li class="contact__list-item">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>Кемерово и область</span>
+            </li>
+          </ul>
+
+          <div class="social" aria-label="Социальные сети">
+            <a class="social__link" href="https://t.me/p_o_l_i_n_a_99" target="_blank" rel="noopener" aria-label="Telegram">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.9 4.6 3.1 11.9c-1 .4-1 1.4-.2 1.7l4.8 1.5 1.9 5.7c.2.6 1 .8 1.4.3l2.5-2.4 4.9 3.6c.6.4 1.4.2 1.6-.6l3-14.6c.2-.9-.6-1.6-1.5-1.2z"/></svg>
+            </a>
+            <a class="social__link" href="https://www.instagram.com/polina.catch" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C8.74 0 8.33.02 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.9 5.9 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.9 5.9 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.38 5.9 5.9 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.13A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07zM12 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.4-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg>
+            </a>
+            <a class="social__link" href="https://max.ru/u/f9LHodD0cOJ0amhYD-4sIZ-RehurZUzhuh4df3IP_wsNBLVmkA1jTOr5BD0" target="_blank" rel="noopener" aria-label="Макс">
+              <svg class="icon" viewBox="90 90 320 320" aria-hidden="true" focusable="false"><path fill-rule="evenodd" clip-rule="evenodd" d="M253.223 398.85c-29.441 0-43.123-4.298-66.905-21.49-15.043 19.341-62.679 34.456-64.756 8.596 0-19.412-4.298-35.816-9.17-53.725C106.59 310.168 100 285.598 100 249.997 100 164.968 169.771 101 252.435 101c82.736 0 147.564 67.12 147.564 149.784.278 81.386-65.391 147.632-146.776 148.066m1.218-224.355c-40.258-2.077-71.633 25.788-78.582 69.484-5.73 36.175 4.442 80.229 13.109 82.522 4.155 1.002 14.613-7.45 21.132-13.969a74.5 74.5 0 0 0 36.39 12.966c41.713 2.006 77.356-29.75 80.157-71.418 1.63-41.756-30.487-77.123-72.206-79.513z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Форма -->
+        <form class="form reveal" id="contact-form" novalidate>
+          <h3 class="form__title">Написать мне</h3>
+
+          <div class="form__field">
+            <label class="form__label" for="name">Имя</label>
+            <input class="form__input" type="text" id="name" name="name" placeholder="Как вас зовут" autocomplete="name" required>
+          </div>
+
+          <div class="form__field">
+            <label class="form__label" for="phone">Номер телефона</label>
+            <input class="form__input" type="tel" id="phone" name="phone" placeholder="+7 (999) 999-99-99" autocomplete="tel" required>
+          </div>
+
+          <div class="form__field">
+            <label class="form__label" for="message">Сообщение</label>
+            <textarea class="form__input form__textarea" id="message" name="message" rows="4" placeholder="Расскажите о вашей съёмке" required></textarea>
+          </div>
+
+          <button class="btn btn--solid form__submit" type="submit">Отправить</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= ПОДВАЛ ======================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copyright">© 2027 Полина Саблина. Все права защищены.</p>
+      <div class="social social--footer" aria-label="Социальные сети">
+        <a class="social__link" href="https://t.me/p_o_l_i_n_a_99" target="_blank" rel="noopener" aria-label="Telegram">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.9 4.6 3.1 11.9c-1 .4-1 1.4-.2 1.7l4.8 1.5 1.9 5.7c.2.6 1 .8 1.4.3l2.5-2.4 4.9 3.6c.6.4 1.4.2 1.6-.6l3-14.6c.2-.9-.6-1.6-1.5-1.2z"/></svg>
+        </a>
+        <a class="social__link" href="https://www.instagram.com/polina.catch" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C8.74 0 8.33.02 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.9 5.9 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.9 5.9 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.38 5.9 5.9 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.13A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07zM12 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.4-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg>
+        </a>
+        <a class="social__link" href="https://max.ru/u/f9LHodD0cOJ0amhYD-4sIZ-RehurZUzhuh4df3IP_wsNBLVmkA1jTOr5BD0" target="_blank" rel="noopener" aria-label="Макс">
+          <svg class="icon" viewBox="90 90 320 320" aria-hidden="true" focusable="false"><path fill-rule="evenodd" clip-rule="evenodd" d="M253.223 398.85c-29.441 0-43.123-4.298-66.905-21.49-15.043 19.341-62.679 34.456-64.756 8.596 0-19.412-4.298-35.816-9.17-53.725C106.59 310.168 100 285.598 100 249.997 100 164.968 169.771 101 252.435 101c82.736 0 147.564 67.12 147.564 149.784.278 81.386-65.391 147.632-146.776 148.066m1.218-224.355c-40.258-2.077-71.633 25.788-78.582 69.484-5.73 36.175 4.442 80.229 13.109 82.522 4.155 1.002 14.613-7.45 21.132-13.969a74.5 74.5 0 0 0 36.39 12.966c41.713 2.006 77.356-29.75 80.157-71.418 1.63-41.756-30.487-77.123-72.206-79.513z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================= ЛАЙТБОКС ГАЛЕРЕИ ======================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox__stage">
+      <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Закрыть">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7 4.3 4.3l6.3 6.3 6.3-6.3 1.4 1.4z"/></svg>
+      </button>
+      <button class="lightbox__arrow lightbox__arrow--prev" id="lightbox-prev" type="button" aria-label="Предыдущая фотография">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.4 4.6 7 12l8.4 7.4 1.4-1.4-6.4-6 6.4-6-1.4-1.4z"/></svg>
+      </button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" id="lightbox-img" src="" alt="">
+        <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+      </figure>
+      <button class="lightbox__arrow lightbox__arrow--next" id="lightbox-next" type="button" aria-label="Следующая фотография">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.6 4.6 7.2 6l6.4 6-6.4 6 1.4 1.4L17 12 8.6 4.6z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
